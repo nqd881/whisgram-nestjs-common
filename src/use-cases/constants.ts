@@ -1,0 +1,3 @@
+export const USE_CASE_COMMAND_CLASS = Symbol.for("USE_CASE_COMMAND_CLASS");
+export const USE_CASE_HANDLER_CLASS = Symbol.for("USE_CASE_HANDLER_CLASS");
+export const USE_CASE_HANDLER_METHOD = Symbol.for("USE_CASE_HANDLER_METHOD");
